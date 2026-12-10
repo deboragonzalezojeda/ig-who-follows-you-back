@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IG Quien Te Sigue De Vuelta</title>
+    <script src="script.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.2/jszip.min.js"></script>
+</head>
+<body>
+    <h1>IG Quien Te Sigue De Vuelta</h1>
+    <p>Bienvenido a IG Quien Te Sigue De Vuelta</p>
+
+    <section>
+        <h2>Instrucciones</h2>
+        <p>Para utilizar esta herramienta, sigue estos pasos:</p>
+        <ol>
+            <li>Primero debes extraer tu información de seguidores y seguidos de Instagram. IMPORTANTE: El archivo debe ser en formato JSON.</li>
+            <li>Descarga el archivo extraído.</li>
+            <li>Sube tus archivos en la sección correspondiente, indicada mas abajo.</li>
+            <li>Haz clic en el botón "Procesar" para iniciar el análisis.</li>
+            <li>La herramienta procesará los archivos y te mostrará quiénes te siguen de vuelta.</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Subir Archivos</h2>
+        <div id="upload-data">
+            <label for="exportedFile">Archivo extraído (formato zip):</label>
+            <input type="file" id="exportedFile" accept=".zip" required><br><br>
+
+            <button type="button" id="processButton">Procesar</button>
+        </div>
+    </section>
+
+    <section>
+        <h2>Resultados</h2>
+        <div id="results">
+            <p>Los resultados se mostrarán aquí después de procesar los archivos.</p>
+        </div>
+    </section>
+</body>
+</html>
